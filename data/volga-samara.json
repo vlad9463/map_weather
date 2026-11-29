@@ -1,26 +1,28 @@
 {
   "station": "Волга у Самары / Самарская область",
-  "updatedAt": "2026-11-28T22:10:56.227482Z",
+  "updatedAt": "2026-11-29T12:12:10.144699Z",
   "level": {
-    "value": 28.6,
+    "value": 28.4,
     "unit": "м БС",
-    "observedOn": "2026-11-28",
+    "observedOn": "2026-11-29",
     "kind": "hydropost",
     "provenance": "automated_source",
     "sourceName": "ФБУ «Администрация Волжского бассейна» · ежедневный бюллетень",
-    "sourceUrl": "https://xn--80adbch2buek4ak3i.xn--p1ai/uploads/28.11.2026.xls",
-    "retrievedAt": "2026-11-28T22:10:56.227482Z",
+    "sourceUrl": "https://www.snt-bugorok.ru/category/bo-11/",
+    "retrievedAt": "2026-11-29T12:12:05.986Z",
     "status": "ok"
   },
   "temperature": {
     "value": 2.8,
     "unit": "°C",
-    "observedOn": "2026-11-28",
+    "observedOn": "2026-11-29",
     "kind": "regional_forecast",
     "sourceName": "Русоир (расчёт по Самарской области)",
     "sourceUrl": "https://rusoir.com/forecast/water-temperature/samarskoj-oblasti",
-    "retrievedAt": "2026-11-28T22:10:52.446Z",
+    "retrievedAt": "2026-11-29T12:12:05.986Z",
     "status": "ok"
   },
-  "errors": {}
+  "errors": {
+    "level_import": "Не удалось получить список официальных бюллетеней: <urlopen error timed out>; 2026-11-29: URLError: <urlopen error timed out>; 2026-11-28: URLError: <urlopen error timed out>; 2026-11-27: URLError: <urlopen error timed out>"
+  }
 }

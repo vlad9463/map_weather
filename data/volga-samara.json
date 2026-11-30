@@ -1,6 +1,6 @@
 {
   "station": "Волга у Самары / Самарская область",
-  "updatedAt": "2026-11-29T22:11:34.242866Z",
+  "updatedAt": "2026-11-30T13:59:47.959694Z",
   "level": {
     "value": 28.4,
     "unit": "м БС",
@@ -9,20 +9,20 @@
     "provenance": "automated_source",
     "sourceName": "ФБУ «Администрация Волжского бассейна» · ежедневный бюллетень",
     "sourceUrl": "https://xn--80adbch2buek4ak3i.xn--p1ai/uploads/29.11.2026.xls",
-    "retrievedAt": "2026-11-29T22:11:34.242866Z",
+    "retrievedAt": "2026-11-30T13:59:47.959694Z",
     "status": "ok"
   },
   "temperature": {
     "value": 2.8,
     "unit": "°C",
-    "observedOn": "2026-11-29",
+    "observedOn": "2026-11-30",
     "kind": "regional_forecast",
     "sourceName": "Русоир (расчёт по Самарской области)",
     "sourceUrl": "https://rusoir.com/forecast/water-temperature/samarskoj-oblasti",
-    "retrievedAt": "2026-11-29T22:11:31.660Z",
+    "retrievedAt": "2026-11-30T13:59:45.810Z",
     "status": "ok"
   },
   "errors": {
-    "level_import": "2026-11-30: HTTPError: HTTP Error 404: Not Found"
+    "level_import": "2026-11-30: ValueError: Missing numeric water level for Samara"
   }
 }

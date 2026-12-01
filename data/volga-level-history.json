@@ -1350,7 +1350,7 @@
       "sourceUrl": "https://xn--80adbch2buek4ak3i.xn--p1ai/uploads/28.11.2026.xls",
       "provenance": "automated_source",
       "kind": "hydropost",
-      "retrievedAt": "2026-11-30T13:59:47.959694Z"
+      "retrievedAt": "2026-12-01T05:54:47.654606Z"
     },
     {
       "date": "2026-11-29",
@@ -1360,7 +1360,7 @@
       "sourceUrl": "https://xn--80adbch2buek4ak3i.xn--p1ai/uploads/29.11.2026.xls",
       "provenance": "automated_source",
       "kind": "hydropost",
-      "retrievedAt": "2026-11-30T13:59:47.959694Z"
+      "retrievedAt": "2026-12-01T05:54:47.654606Z"
     }
   ],
   "note": "Только наблюдения, автоматически прочитанные из официальных ежедневных XLS. Пропущенные дни не заполняются."

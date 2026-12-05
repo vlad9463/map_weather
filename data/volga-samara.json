@@ -1,6 +1,6 @@
 {
   "station": "Волга у Самары / Самарская область",
-  "updatedAt": "2026-12-05T12:16:07.601088Z",
+  "updatedAt": "2026-12-05T22:23:12.576567Z",
   "level": {
     "value": 28.4,
     "unit": "м БС",
@@ -9,18 +9,18 @@
     "provenance": "automated_source",
     "sourceName": "ФБУ «Администрация Волжского бассейна» · ежедневный бюллетень",
     "sourceUrl": "https://www.snt-bugorok.ru/category/bo-11/",
-    "retrievedAt": "2026-12-05T12:16:04.741Z",
+    "retrievedAt": "2026-12-05T22:23:05.578Z",
     "status": "stale",
     "warning": "Последняя измеренная отметка устарела"
   },
   "temperature": {
     "value": 1.7,
     "unit": "°C",
-    "observedOn": "2026-12-05",
+    "observedOn": "2026-12-06",
     "kind": "regional_forecast",
     "sourceName": "Русоир (расчёт по Самарской области)",
     "sourceUrl": "https://rusoir.com/forecast/water-temperature/samarskoj-oblasti",
-    "retrievedAt": "2026-12-05T12:16:04.741Z",
+    "retrievedAt": "2026-12-05T22:23:05.578Z",
     "status": "ok"
   },
   "errors": {

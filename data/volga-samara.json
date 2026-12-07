@@ -1,6 +1,6 @@
 {
   "station": "Волга у Самары / Самарская область",
-  "updatedAt": "2026-12-06T22:24:27.910274Z",
+  "updatedAt": "2026-12-07T13:51:08.594710Z",
   "level": {
     "value": 28.4,
     "unit": "м БС",
@@ -9,7 +9,7 @@
     "provenance": "automated_source",
     "sourceName": "ФБУ «Администрация Волжского бассейна» · ежедневный бюллетень",
     "sourceUrl": "https://www.snt-bugorok.ru/category/bo-11/",
-    "retrievedAt": "2026-12-06T22:24:25.642Z",
+    "retrievedAt": "2026-12-07T13:51:06.032Z",
     "status": "stale",
     "warning": "Последняя измеренная отметка устарела"
   },
@@ -20,11 +20,11 @@
     "kind": "regional_forecast",
     "sourceName": "Русоир (расчёт по Самарской области)",
     "sourceUrl": "https://rusoir.com/forecast/water-temperature/samarskoj-oblasti",
-    "retrievedAt": "2026-12-06T22:24:25.642Z",
+    "retrievedAt": "2026-12-07T13:51:06.032Z",
     "status": "ok"
   },
   "errors": {
     "level": "Нет нового уровня: последние наблюдения за 2026-11-29",
-    "level_import": "2026-12-06: ValueError: Missing numeric water level for Samara; 2026-12-05: ValueError: Missing numeric water level for Samara; 2026-12-04: ValueError: Missing numeric water level for Samara; 2026-12-03: ValueError: Missing numeric water level for Samara; 2026-12-02: ValueError: Missing numeric water level for Samara"
+    "level_import": "2026-12-07: ValueError: Missing numeric water level for Samara; 2026-12-06: ValueError: Missing numeric water level for Samara; 2026-12-05: ValueError: Missing numeric water level for Samara; 2026-12-04: ValueError: Missing numeric water level for Samara; 2026-12-03: ValueError: Missing numeric water level for Samara"
   }
 }

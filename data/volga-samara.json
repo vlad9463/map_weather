@@ -1,6 +1,6 @@
 {
   "station": "Волга у Самары / Самарская область",
-  "updatedAt": "2026-12-08T04:29:15.369776Z",
+  "updatedAt": "2026-12-08T21:27:40.630877Z",
   "level": {
     "value": 28.4,
     "unit": "м БС",
@@ -16,15 +16,15 @@
   "temperature": {
     "value": 1.7,
     "unit": "°C",
-    "observedOn": "2026-12-08",
+    "observedOn": "2026-12-09",
     "kind": "regional_forecast",
     "sourceName": "Русоир (расчёт по Самарской области)",
     "sourceUrl": "https://rusoir.com/forecast/water-temperature/samarskoj-oblasti",
-    "retrievedAt": "2026-12-08T04:29:12.614Z",
+    "retrievedAt": "2026-12-08T21:27:37.910Z",
     "status": "ok"
   },
   "errors": {
     "level": "Нет нового уровня: последние наблюдения за 2026-11-29",
-    "level_import": "2026-12-07: ValueError: Missing numeric water level for Samara; 2026-12-06: ValueError: Missing numeric water level for Samara; 2026-12-05: ValueError: Missing numeric water level for Samara; 2026-12-04: ValueError: Missing numeric water level for Samara; 2026-12-03: ValueError: Missing numeric water level for Samara"
+    "level_import": "2026-12-08: ValueError: Missing numeric water level for Samara; 2026-12-07: ValueError: Missing numeric water level for Samara; 2026-12-06: ValueError: Missing numeric water level for Samara; 2026-12-05: ValueError: Missing numeric water level for Samara; 2026-12-04: ValueError: Missing numeric water level for Samara"
   }
 }

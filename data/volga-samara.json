@@ -1,6 +1,6 @@
 {
   "station": "Волга у Самары / Самарская область",
-  "updatedAt": "2026-12-20T19:24:39.053711Z",
+  "updatedAt": "2026-12-21T10:54:24.687689Z",
   "level": {
     "value": 28.4,
     "unit": "м БС",
@@ -16,15 +16,15 @@
   "temperature": {
     "value": 1.7,
     "unit": "°C",
-    "observedOn": "2026-12-20",
+    "observedOn": "2026-12-21",
     "kind": "regional_forecast",
     "sourceName": "Русоир (расчёт по Самарской области)",
     "sourceUrl": "https://rusoir.com/forecast/water-temperature/samarskoj-oblasti",
-    "retrievedAt": "2026-12-20T19:24:36.153Z",
+    "retrievedAt": "2026-12-21T10:54:21.533Z",
     "status": "ok"
   },
   "errors": {
     "level": "Нет нового уровня: последние наблюдения за 2026-11-29",
-    "level_import": "2026-12-20: ValueError: Missing numeric water level for Samara; 2026-12-19: ValueError: Not an Excel XLS/OLE file; 2026-12-18: ValueError: Missing numeric water level for Samara; 2026-12-17: ValueError: Missing numeric water level for Samara; 2026-12-16: ValueError: Missing numeric water level for Samara"
+    "level_import": "2026-12-21: TimeoutError: The read operation timed out; 2026-12-20: TimeoutError: The read operation timed out; 2026-12-19: TimeoutError: The read operation timed out; 2026-12-18: TimeoutError: The read operation timed out; 2026-12-17: TimeoutError: The read operation timed out"
   }
 }

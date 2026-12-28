@@ -1,6 +1,6 @@
 {
   "station": "Волга у Самары / Самарская область",
-  "updatedAt": "2026-12-27T15:24:16.209462Z",
+  "updatedAt": "2026-12-28T03:30:30.101328Z",
   "level": {
     "value": 28.4,
     "unit": "м БС",
@@ -16,11 +16,11 @@
   "temperature": {
     "value": 1.7,
     "unit": "°C",
-    "observedOn": "2026-12-27",
+    "observedOn": "2026-12-28",
     "kind": "regional_forecast",
     "sourceName": "Русоир (расчёт по Самарской области)",
     "sourceUrl": "https://rusoir.com/forecast/water-temperature/samarskoj-oblasti",
-    "retrievedAt": "2026-12-27T15:24:14.324Z",
+    "retrievedAt": "2026-12-28T03:30:27.842Z",
     "status": "ok"
   },
   "errors": {
